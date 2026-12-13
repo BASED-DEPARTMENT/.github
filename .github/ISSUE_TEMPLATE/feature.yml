@@ -1,0 +1,25 @@
+name: Фича / улучшение
+description: Новая возможность или заметное улучшение существующего поведения
+type: Feature
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Зачем это нужно (проблема / цель)
+      placeholder: Какую реальную задачу или боль закрываем
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Что должно получиться (критерии готовности)
+      placeholder: Конкретные проверяемые пункты без воды
+    validations:
+      required: false
+  - type: textarea
+    id: links
+    attributes:
+      label: Контекст и ссылки
+      placeholder: Связанные задачи/PR. Если даёте ссылку gctx:/grimoire:// — кратко напишите рядом, что внутри.
+    validations:
+      required: false
