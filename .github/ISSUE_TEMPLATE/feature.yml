@@ -3,17 +3,17 @@ description: Новая возможность или заметное улуч�
 type: Feature
 body:
   - type: textarea
-    id: problem
+    id: plain_summary
     attributes:
-      label: Зачем это нужно (проблема / цель)
-      placeholder: Какую реальную задачу или боль закрываем
+      label: Зачем это нужно (простыми словами)
+      placeholder: 1–2 предложения для человека без контекста: что сейчас неудобно/болит и что реально изменится после внедрения.
     validations:
       required: true
   - type: textarea
     id: acceptance
     attributes:
-      label: Что должно получиться (критерии готовности)
-      placeholder: Конкретные проверяемые пункты без воды
+      label: Критерии готовности и техдетали
+      placeholder: Конкретные проверяемые пункты, схемы/ограничения (если есть).
     validations:
       required: false
   - type: textarea
