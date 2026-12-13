@@ -3,23 +3,23 @@ description: Что-то сломалось, работает неправиль
 type: Bug
 body:
   - type: textarea
-    id: what_happened
+    id: plain_summary
     attributes:
-      label: Что сломалось и как воспроизвести
-      placeholder: Коротко и честно: что делали, что произошло, текст ошибки/шаги
+      label: Суть проблемы простыми словами
+      placeholder: 1–2 предложения для человека без контекста: что сломалось и как это мешает в работе (без сырых схем и байтов).
     validations:
       required: true
   - type: textarea
-    id: expected
+    id: details
     attributes:
-      label: Что ожидалось
-      placeholder: Как должно работать на самом деле
+      label: Как воспроизвести и что ожидалось
+      placeholder: Шаги воспроизведения, текст ошибки, ожидаемое поведение.
     validations:
       required: false
   - type: textarea
     id: context
     attributes:
-      label: Контекст, логи, ссылки
+      label: Техдетали, логи, ссылки
       placeholder: Ветка/коммит/версия, логи, скрин. Если даёте ссылку gctx:/grimoire:// — кратко напишите рядом, что внутри.
     validations:
       required: false
