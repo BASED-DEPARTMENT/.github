@@ -1,0 +1,25 @@
+name: Баг
+description: Что-то сломалось, работает неправильно или падает
+type: Bug
+body:
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: Что сломалось и как воспроизвести
+      placeholder: Коротко и честно: что делали, что произошло, текст ошибки/шаги
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что ожидалось
+      placeholder: Как должно работать на самом деле
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Контекст, логи, ссылки
+      placeholder: Ветка/коммит/версия, логи, скрин. Если даёте ссылку gctx:/grimoire:// — кратко напишите рядом, что внутри.
+    validations:
+      required: false
